@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -e
+
 # ==============================================================================
 # Script Name   : install_git.sh
 # Description   : This script checks the operating system and installs Git.
@@ -32,18 +34,27 @@
 #
 # ==============================================================================
 
-echo "Script to install git"
-echo "Installation Started"
+echo "Checking whether Git is installed..."
 
-if [ "$(uname)" == "Linux" ];
+if command -v git &> /dev/null
 then
-    echo "this is linux box, installing git"
-    apt install git
-elif [ "$(uname)" == "Darwin" ]
-then
-    echo "this is not linux box"
-    echo "this is MacOS"
-    brew install git
-else 
-    echo "not installing"
+    echo "Git is already installed."
+    git --version
+else
+    echo "Git is not installed. Starting installation..."
+
+    if [ "$(uname)" == "Linux" ]
+    then
+        sudo apt install -y git
+
+    elif [ "$(uname)" == "Darwin" ]
+    then
+        brew install git
+
+    else
+        echo "Unsupported operating system."
+        exit 1
+    fi
 fi
+
+echo "Script execution completed."
