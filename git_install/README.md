@@ -31,10 +31,10 @@ Before executing the script, ensure the following requirements are met:
 
 1. Bash shell must be available.
 2. For Linux:
-  - APT package manager must be available.
-  - Sudo privileges are required.
+    - APT package manager must be available.
+    - Sudo privileges are required.
 3. For macOS:
-  - Homebrew must be installed.
+    - Homebrew must be installed.
 4. An active internet connection is required to download Git if it is not already installed.
 
 ### Project Structure
@@ -71,13 +71,13 @@ The script follows these steps:
 
 1. Checks whether Git is already installed using command -v git.
 2. If Git is installed:
-  - Displays a message.
-  - Prints the installed Git version.
-  - Skips installation.
+    - Displays a message.
+    - Prints the installed Git version.
+    - Skips installation.
 3. If Git is not installed:
-  - Identifies the operating system using uname.
-  - For Linux, installs Git using APT.
-  - For macOS, installs Git using Homebrew.
+    - Identifies the operating system using uname.
+    - For Linux, installs Git using APT.
+    - For macOS, installs Git using Homebrew.
 
 4. If the operating system is unsupported, displays an error message and exits.
 
@@ -172,14 +172,14 @@ Important Shell Scripting Concepts Used
 ## Future Improvements
 
 The project can be enhanced with the following features:
-- Add support for RHEL, CentOS and Fedora using YUM/DNF.
-- Add support for Arch Linux using Pacman.
-- Add logging functionality to capture installation details.
-- Add better error handling.
-- Add Git version checking and updating functionality.
+  - Add support for RHEL, CentOS and Fedora using YUM/DNF.
+  - Add support for Arch Linux using Pacman.
+  - Add logging functionality to capture installation details.
+  - Add better error handling.
+  - Add Git version checking and updating functionality.
 
 ## Author
 ### Rajesh
-- Project: Git Installation Automation
-- Version: v0.0.1
-- Language: Bash / Shell Scripting
+  - Project: Git Installation Automation
+  - Version: v0.0.1
+  - Language: Bash / Shell Scripting
